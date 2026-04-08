@@ -20,7 +20,7 @@
     "dependencies": {
       "@prisma/client": "^4.6.1",
       "dotenv": "^16.0.3",
-      "drizzle-orm": "0.27.3-0ea6f8c",
+      "drizzle-orm": "0.45.2",
       "get-port": "^6.1.2",
       "mitata": "^0.1.6",
       "pg": "^8.11.2",
